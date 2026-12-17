@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1293 Local Marketing Assistant logo">
+  <rect width="256" height="256" rx="52" fill="#160510"/>
+  <path d="M52 104 L150 62 L150 178 L52 136 Z" fill="rgba(232,121,249,0.22)" stroke="#e879f9" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="34" y="100" width="24" height="40" rx="8" fill="#c026d3"/>
+  <path d="M74 142 L88 196 Q90 208 102 206 L112 204 Q122 202 118 190 L104 150" fill="none" stroke="#e879f9" stroke-width="8" stroke-linecap="round"/>
+  <path d="M176 84 Q196 120 176 156 M198 66 Q230 120 198 174" fill="none" stroke="#fb7185" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="150" cy="62" r="9" fill="#fbbf24"/>
+</svg>
